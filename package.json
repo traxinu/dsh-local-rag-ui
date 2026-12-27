@@ -1,0 +1,59 @@
+{
+  "name": "@traxinu/dsh-local-rag-ui",
+  "version": "1.3.0",
+  "type": "module",
+  "description": "Companion management UI for @traxinu/dsh-local-rag: upload documents, inspect parse status, preview chunks with tunable parameters, rebuild embeddings, browse chunks, and delete documents or the index.",
+  "license": "MIT",
+  "author": "traxinu",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "knowledge-base",
+    "rag",
+    "management-ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/traxinu/dsh-local-rag-ui.git"
+  },
+  "homepage": "https://github.com/traxinu/dsh-local-rag-ui#readme",
+  "bugs": {
+    "url": "https://github.com/traxinu/dsh-local-rag-ui/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

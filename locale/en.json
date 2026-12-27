@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local knowledge base",
+    "description": "Opens a global Local knowledge base page from the left sidebar: upload Markdown, text, PDF, Office documents, and common images; inspect status, configure chunking in natural language or directly, preview, update one document or rebuild the index, and use a vision model for image-only pages. Documents and the SQLite index stay local; embedding and image OCR send the relevant text or images to the configured cloud models. Disabling the page leaves documents and the index intact."
+  }
+}
